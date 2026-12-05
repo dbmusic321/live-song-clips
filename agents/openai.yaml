@@ -1,4 +1,4 @@
 interface:
-  display_name: "唱歌切片技能"
+  display_name: "大冰的小屋｜直播唱歌切片"
   short_description: "支持 24 种风格，按现场氛围逐首选开头和连贯唱段，保留原声与同步歌词"
   default_prompt: "用 $live-song-clips 逐首剪这段直播，按现场氛围选最抓人的入点，保住每段演唱的连贯性。"
